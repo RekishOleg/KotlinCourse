@@ -16,8 +16,6 @@ fun main() {
     val dataBook1 = DataBook("Трансерфинг реальности", "Вадим Зеланд")
     val dataBook2 = DataBook("Трансерфинг реальности", "Вадим Зеланд")
 
-    println(regularBook1 == dataBook1) //False так как сравнивается адрес в памяти и сами свойства
-    println(regularBook2 == dataBook2) //False аналогично
     println(dataBook1 == dataBook2) // True сравниваются сами значения, а не адреса в памяти
     println(regularBook1 == regularBook2) //False так как сравниваются два адреса в памяти, а они разные
 }
