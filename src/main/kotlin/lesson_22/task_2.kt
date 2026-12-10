@@ -15,5 +15,5 @@ fun main() {
     val dataBook1 = DataBook1("Трансерфинг реальности", "Вадим Зеланд")
 
     println(dataBook1) // выводятся данные в читаемом формате так как у классов данных есть переопределенный метод toString
-    println(regularBook1) //Выводит ссылку в памяти
+    println(regularBook1) //Выводит хешкод
 }
