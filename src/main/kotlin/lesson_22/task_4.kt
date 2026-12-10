@@ -15,7 +15,7 @@ class MainScreenViewModel(
         println(mainScreenState)
         mainScreenState = mainScreenState.copy(isLoading = true)
         println(mainScreenState)
-        mainScreenState = mainScreenState.copy(data = "Данные...")
+        mainScreenState = mainScreenState.copy(data = "Данные...", isLoading = false)
         println(mainScreenState)
     }
 
